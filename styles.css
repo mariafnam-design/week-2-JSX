@@ -1,8 +1,16 @@
+/* --------------------------------------------
+   Reset
+   -------------------------------------------- */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+/* --------------------------------------------
+   Page
+   -------------------------------------------- */
 
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -14,6 +22,28 @@ body {
     padding: 20px;
 }
 
+/* Version badge, fixed at the top of the viewport */
+.page-label {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    color: #666;
+    background: #fff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.page-label strong {
+    color: #333;
+}
+
+/* --------------------------------------------
+   Card row
+   -------------------------------------------- */
+
 .cards-container {
     display: flex;
     flex-direction: row;
@@ -21,7 +51,12 @@ body {
     flex-wrap: nowrap;
     justify-content: center;
     align-items: flex-start;
+    overflow-x: auto;
 }
+
+/* --------------------------------------------
+   Card
+   -------------------------------------------- */
 
 .card {
     display: flex;
@@ -95,6 +130,11 @@ body {
     font-weight: 400;
 }
 
+/* --------------------------------------------
+   Buttons
+   -------------------------------------------- */
+
+/* Shared pill shape; sits at the bottom of the card */
 .download-button {
     margin-top: auto;
     width: fit-content;
@@ -117,6 +157,7 @@ body {
     background-color: #D8D6CE;
 }
 
+/* Primary = filled black (Get Pro) */
 .download-button.primary {
     background-color: #111;
     color: #fff;
@@ -128,21 +169,4 @@ body {
 
 .download-button.primary:active {
     background-color: #333;
-}
-
-.page-label {
-    position: fixed;
-    top: 16px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 14px;
-    color: #666;
-    background: #fff;
-    padding: 8px 16px;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-}
-
-.page-label strong {
-    color: #333;
 }
